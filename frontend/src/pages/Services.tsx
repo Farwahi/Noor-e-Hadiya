@@ -18,7 +18,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "istighfar",
@@ -28,7 +28,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "la-hawla-wa-la-quwwata",
@@ -38,7 +38,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "kalma-tawheed",
@@ -48,7 +48,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "tasbih-zahra",
@@ -58,7 +58,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "nade-ali",
@@ -68,7 +68,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "ya-rahman",
@@ -78,7 +78,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
   {
     id: "ya-shafi",
@@ -88,7 +88,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Tasbih & Duas",
-    icon: "/icons/tasbih.png",
+    icon: import.meta.env.BASE_URL + "icons/tasbih.png",
   },
 
   /* =========================
@@ -102,7 +102,7 @@ const SERVICES: Service[] = [
     pricePKR: 1200,
     priceUSD: 5,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/quran.png",
+    icon: import.meta.env.BASE_URL + "icons/quran.png",
   },
   {
     id: "ayat-e-karima",
@@ -112,7 +112,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/ayat.png",
+    icon: import.meta.env.BASE_URL + "icons/ayat.png",
   },
   {
     id: "ayat-ul-kursi",
@@ -122,7 +122,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/ayat-ul-kursi.png",
+    icon: import.meta.env.BASE_URL + "icons/ayat-ul-kursi.png",
   },
   {
     id: "4-qul",
@@ -132,7 +132,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/4-qul.png",
+    icon: import.meta.env.BASE_URL + "icons/4-qul.png",
   },
   {
     id: "surah-fatiha",
@@ -142,7 +142,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/soorah-fateha.png",
+    icon: import.meta.env.BASE_URL + "icons/soorah-fateha.png",
   },
   {
     id: "surah-ikhlas",
@@ -152,7 +152,7 @@ const SERVICES: Service[] = [
     pricePKR: 900,
     priceUSD: 4,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/soorah-ikhlas.png",
+    icon: import.meta.env.BASE_URL + "icons/soorah-ikhlas.png",
   },
   {
     id: "surah-mulk",
@@ -162,7 +162,7 @@ const SERVICES: Service[] = [
     pricePKR: 900,
     priceUSD: 4,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/soorah-mulk.png",
+    icon: import.meta.env.BASE_URL + "icons/soorah-mulk.png",
   },
   {
     id: "surah-yaseen",
@@ -172,7 +172,7 @@ const SERVICES: Service[] = [
     pricePKR: 900,
     priceUSD: 4,
     category: "Qur’an & Surah Recitation",
-    icon: "/icons/soorah-yaseen.png",
+    icon: import.meta.env.BASE_URL + "icons/soorah-yaseen.png",
   },
 
   /* =========================
@@ -186,7 +186,7 @@ const SERVICES: Service[] = [
     pricePKR: 1500,
     priceUSD: 6,
     category: "Qaza Namaz",
-    icon: "/icons/namaz.png",
+    icon: import.meta.env.BASE_URL + "icons/namaz.png",
   },
   {
     id: "qaza-namaz-1year",
@@ -196,7 +196,7 @@ const SERVICES: Service[] = [
     pricePKR: 1500,
     priceUSD: 6,
     category: "Qaza Namaz",
-    icon: "/icons/namaz.png",
+    icon: import.meta.env.BASE_URL + "icons/namaz.png",
   },
   {
     id: "qaza-namaz-5year",
@@ -206,7 +206,7 @@ const SERVICES: Service[] = [
     pricePKR: 1500,
     priceUSD: 6,
     category: "Qaza Namaz",
-    icon: "/icons/namaz.png",
+    icon: import.meta.env.BASE_URL + "icons/namaz.png",
   },
   {
     id: "qaza-namaz-10year",
@@ -216,7 +216,7 @@ const SERVICES: Service[] = [
     pricePKR: 1500,
     priceUSD: 6,
     category: "Qaza Namaz",
-    icon: "/icons/namaz.png",
+    icon: import.meta.env.BASE_URL + "icons/namaz.png",
   },
 
   /* =========================
@@ -230,7 +230,7 @@ const SERVICES: Service[] = [
     pricePKR: 700,
     priceUSD: 3,
     category: "Qaza Roza",
-    icon: "/icons/roza-1m.png",
+    icon: import.meta.env.BASE_URL + "icons/roza-1m.png",
   },
   {
     id: "qaza-roza-1month",
@@ -240,7 +240,7 @@ const SERVICES: Service[] = [
     pricePKR: 15000,
     priceUSD: 60,
     category: "Qaza Roza",
-    icon: "/icons/roza-1m.png",
+    icon: import.meta.env.BASE_URL + "icons/roza-1m.png",
   },
   {
     id: "qaza-roza-1year",
@@ -250,7 +250,7 @@ const SERVICES: Service[] = [
     pricePKR: 130000,
     priceUSD: 550,
     category: "Qaza Roza",
-    icon: "/icons/roza-1yrs.png",
+    icon: import.meta.env.BASE_URL + "icons/roza-1yrs.png",
   },
 
   /* =========================
@@ -265,7 +265,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Additional Ziyārah & Special Services",
-    icon: "/icons/dua.png",
+    icon: import.meta.env.BASE_URL + "icons/dua.png",
   },
   {
     id: "dua-e-kheir-karbala",
@@ -275,7 +275,7 @@ const SERVICES: Service[] = [
     pricePKR: 600,
     priceUSD: 3,
     category: "Additional Ziyārah & Special Services",
-    icon: "/icons/dua1.png",
+    icon: import.meta.env.BASE_URL + "icons/dua1.png",
   },
 
   {
@@ -286,7 +286,7 @@ const SERVICES: Service[] = [
     pricePKR: 1500,
     priceUSD: 6,
     category: "Additional Ziyārah & Special Services",
-    icon: "/icons/niaz.png",
+    icon: import.meta.env.BASE_URL + "icons/niaz.png",
   },
   {
     id: "khatam-special",
@@ -296,7 +296,7 @@ const SERVICES: Service[] = [
     pricePKR: 2500,
     priceUSD: 10,
     category: "Additional Ziyārah & Special Services",
-    icon: "/icons/quran.png",
+    icon: import.meta.env.BASE_URL + "icons/quran.png",
   },
 ];
 
