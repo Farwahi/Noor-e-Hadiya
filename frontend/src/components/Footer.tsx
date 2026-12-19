@@ -9,23 +9,23 @@ export default function Footer() {
 
           <div className="social-icons">
             <a className="social-icon" href="https://facebook.com" target="_blank" rel="noreferrer">
-              <img src="/social/facebook.png" alt="Facebook" />
+              <img src={`${import.meta.env.BASE_URL}social/facebook.png`} alt="Facebook" />
             </a>
 
             <a className="social-icon" href="https://instagram.com" target="_blank" rel="noreferrer">
-              <img src="/social/instagram.png" alt="Instagram" />
+              <img src={`${import.meta.env.BASE_URL}social/instagram.png`} alt="Instagram" />
             </a>
 
             <a className="social-icon" href="https://tiktok.com" target="_blank" rel="noreferrer">
-              <img src="/social/tiktok.png" alt="TikTok" />
+              <img src={`${import.meta.env.BASE_URL}social/tiktok.png`} alt="TikTok" />
             </a>
 
             <a className="social-icon" href="https://youtube.com" target="_blank" rel="noreferrer">
-              <img src="/social/youtube.png" alt="YouTube" />
+              <img src={`${import.meta.env.BASE_URL}social/youtube.png`} alt="YouTube" />
             </a>
 
             <a className="social-icon" href="https://wa.me/447551214149" target="_blank" rel="noreferrer">
-              <img src="/social/whatsapp.png" alt="WhatsApp" />
+              <img src={`${import.meta.env.BASE_URL}social/whatsapp.png`} alt="WhatsApp" />
             </a>
           </div>
         </div>
