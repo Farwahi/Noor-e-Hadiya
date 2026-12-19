@@ -165,7 +165,7 @@ export default function Sadaqah() {
         <div className="sadaqah-card">
           {/* Header */}
           <div className="sadaqah-head">
-            <img className="sadaqah-img" src="/sadaqah.png" alt="Sadaqah" />
+           <img className="sadaqah-img" src={`${import.meta.env.BASE_URL}sadaqah.png`} alt="Sadaqah" />
             <div>
               <div className="sadaqah-title">Sadaqah & Voluntary Donations</div>
               <div className="sadaqah-subtitle">Any Amount</div>
