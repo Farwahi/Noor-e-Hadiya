@@ -8,7 +8,7 @@ export default function Navbar() {
         {/* Brand + Logo */}
         <div className="nav-brand">
           <img
-            src="/logo.png"
+            src={`${import.meta.env.BASE_URL}logo.png`}
             alt="Noor e Hadiya"
             className="nav-logo"
           />
@@ -23,10 +23,7 @@ export default function Navbar() {
           <NavLink to="/" end>Home</NavLink>
           <NavLink to="/services">Services</NavLink>
           <NavLink to="/sadaqah">Sadaqah</NavLink>
-
-          {/* ✅ NEW: Calculators */}
           <NavLink to="/calculators">Calculators</NavLink>
-
           <NavLink to="/about">About</NavLink>
           <NavLink to="/contact">Contact</NavLink>
           <NavLink to="/cart">Cart</NavLink>
